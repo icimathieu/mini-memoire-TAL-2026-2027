@@ -1,0 +1,17 @@
+<section id="gt">
+<p class="label">La vérité de terrain</p>
+<h2>Superposer, puis vérifier</h2>
+<div class="etapes">
+<div class="etape"><p class="label">1 · géométrie</p><h3>Chaque ligne PERO va à l’article qui couvre plus de la moitié de sa surface</h3><p class="code">Rectangles Impresso en pixels natifs ; échelle par page (images IIIF « max » = ½ natif).</p></div>
+<div class="etape"><p class="label">2 · texte</p><h3>Les lignes ambiguës sont cherchées dans le texte des articles voisins</h3><p class="code">On ne contredit la géométrie que sur un accord net. Classes : article, pub, tableau, hors article.</p></div>
+<div class="etape"><p class="label">3 · contrôle</p><h3>Chaque article PERO est comparé à son texte Impresso intégral</h3><p class="code">Longueurs, 20 premiers et 20 derniers mots : une frontière décalée se voit.</p></div>
+</div>
+<div class="rangee quatre">
+<div class="stat"><p class="n">94,9 %</p><p class="l">des lignes rattachées à un item (le reste : titres de une, marges)</p></div>
+<div class="stat"><p class="n">0,98</p><p class="l">rapport médian des longueurs, 247 768 articles</p></div>
+<div class="stat"><p class="n">1,9 %</p><p class="l">d’articles suspects (début ou fin discordants)</p></div>
+<div class="stat"><p class="n accent">2,2 %</p><p class="l">des lignes perdues si l’on étiquetait par bloc PERO</p></div>
+</div>
+<div class="pied"><p class="mention">22,9 M lignes · 3 743 numéros · silver standard (segmentation automatique de la BnF) · Des pages aux articles · 5</p></div>
+<aside>La projection est purement géométrique ; le texte intégral d’Impresso sert d’abord au contrôle. Les articles reconstitués ont presque exactement la longueur de leur équivalent Impresso, et leurs débuts et fins concordent (médianes 0,96 à 0,99). Le texte ne corrige que 0,1 % des lignes : la géométrie suffit, le texte la certifie. Dernier chiffre, décisif pour la suite : 2,2 % des lignes sont dans un bloc PERO qui chevauche deux articles. Il faut donc segmenter au niveau de la ligne, pas du bloc. Limite : c’est une silver standard, à vérifier à la main sur un échantillon.</aside>
+</section>

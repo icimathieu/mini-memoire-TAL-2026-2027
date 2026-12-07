@@ -1,0 +1,32 @@
+<section id="pipeline" style="padding-bottom:96px">
+<p class="label">La chaîne</p>
+<h2>Deux sources, une vérité de terrain</h2>
+<!-- A 0,0,280,150  B 461,0  C 922,0  D 1384,400  E 922,400  F 461,400  G 0,400 -->
+<div class="host">
+<div class="box" style="left:0px; top:0px"><b>① Sélection</b><br>numéros Impresso à texte intégral</div>
+<div class="box" style="left:461px; top:0px"><b>② Scraping</b><br>IIIF Gallica, réduction à 2864 px</div>
+<div class="box" style="left:922px; top:0px"><b>③ OCR PERO</b><br>GPU + CPU, comme le corpus</div>
+<div class="box cle" style="left:1384px; top:400px"><b>④ Projection</b><br>ligne → article qui la recouvre</div>
+<div class="box cle" style="left:922px; top:400px"><b>⑤ Contrôle</b><br>par le texte intégral Impresso</div>
+<div class="box avenir" style="left:461px; top:400px"><b>⑥ Segmenteur</b><br>texte + mise en page</div>
+<div class="box avenir" style="left:0px; top:400px"><b>⑦ Classification</b><br>pro / anti-pasteur</div>
+<x-connector x1="280" y1="75" x2="461" y2="75" style="color:#0C0C0D; border-width:4px"></x-connector>
+<x-connector x1="741" y1="75" x2="922" y2="75" style="color:#0C0C0D; border-width:4px"></x-connector>
+<x-connector x1="1202" y1="75" x2="1524" y2="400" route="hv" style="color:#0C0C0D; border-width:4px"></x-connector>
+<x-connector x1="140" y1="150" x2="140" y2="300" head="none" style="color:#0C0C0D; border-width:4px"></x-connector>
+<x-connector x1="140" y1="300" x2="1444" y2="300" head="none" style="color:#0C0C0D; border-width:4px"></x-connector>
+<x-connector x1="1444" y1="300" x2="1444" y2="400" style="color:#0C0C0D; border-width:4px"></x-connector>
+<x-connector x1="1384" y1="475" x2="1202" y2="475" style="color:#0C0C0D; border-width:4px"></x-connector>
+<x-connector x1="922" y1="475" x2="741" y2="475" style="color:#8A8A8E; border-width:4px; border-style:dashed"></x-connector>
+<x-connector x1="461" y1="475" x2="280" y2="475" style="color:#8A8A8E; border-width:4px; border-style:dashed"></x-connector>
+<p class="donnee" style="left:290px; top:90px; width:162px">ARK, folios</p>
+<p class="donnee" style="left:751px; top:90px; width:162px">images</p>
+<p class="donnee" style="left:1214px; top:2px; width:296px; line-height:1.2">JSON PERO : lignes + bbox</p>
+<p class="donnee" style="left:160px; top:312px; width:1260px">items Impresso : rectangles [x, y, w, h], type (article, pub, tableau), texte intégral</p>
+<p class="donnee" style="left:1212px; top:490px; width:164px">ligne → article</p>
+<p class="donnee" style="left:751px; top:490px; width:162px">vérité de terrain</p>
+<p class="donnee" style="left:290px; top:490px; width:162px">articles</p>
+</div>
+<p class="legende">Boîte = traitement · <span class="accent">texte rouge = données qui circulent</span> · pointillés = à venir</p>
+<aside>Lecture : en haut, la branche image. On sélectionne les numéros où Impresso fournit à la fois la segmentation et le texte intégral, on retélécharge leurs images depuis Gallica et on les océrise avec PERO, comme le reste du corpus. Impresso arrive aussi par la flèche du bas : ses rectangles d’articles. L’étape 4 superpose les deux ; l’étape 5 utilise le texte d’Impresso pour contrôler et corriger. On obtient une vérité de terrain au niveau de la ligne, qui servira à entraîner et à évaluer le segmenteur.</aside>
+</section>

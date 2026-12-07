@@ -1,0 +1,11 @@
+[project]
+name = "mini-memoire-tal-2026-2027"
+version = "0.1.0"
+description = "Structuration en articles d'OCR PERO de presse ancienne : vérité de terrain Impresso projetée, segmentation (mini-mémoire TAL, ENC 2026-2027)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "huggingface-hub>=2.6.0",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "rapidfuzz>=3.14.7",
+]

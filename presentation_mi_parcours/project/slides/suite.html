@@ -1,0 +1,11 @@
+<section id="suite">
+<p class="label">La suite</p>
+<h2>Un segmenteur sans fine-tuning, testé hors de ses titres</h2>
+<div class="etapes">
+<div class="etape"><p class="label">méthode de base</p><h3>Deux lignes consécutives : même article ?</h3><p class="code">Embeddings gelés (Sentence-BERT, CamemBERT) + traits de mise en page (colonne, interligne, capitales), puis régression logistique. Témoins : règles, TF-IDF.</p></div>
+<div class="etape"><p class="label">évaluation</p><h3>Pk, WindowDiff, F1 des articles</h3><p class="code">Leave-one-title-out : la presse du mémoire (Le Temps, Le Petit Journal) n’a pas de vérité Impresso.</p></div>
+<div class="etape fantome"><p class="label">hors domaine</p><h3>Les revues scientifiques</h3><p class="code">L’essentiel du corpus, mais une autre mise en page : risque de surapprentissage sur la presse. Vérité à annoter à la main.</p></div>
+</div>
+<div class="pied"><p class="mention">Des pages aux articles · 6</p></div>
+<aside>Choix assumé : pas de fine-tuning pour la baseline, comme dans le tutoriel 5 du cours. La vraie question est la généralisation : les titres où j’ai une vérité de terrain ne sont pas ceux que je veux structurer. D’où l’évaluation en leave-one-title-out, et les revues scientifiques traitées à part, comme un test hors domaine.</aside>
+</section>

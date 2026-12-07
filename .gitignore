@@ -1,0 +1,25 @@
+# Environnement uv
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données : jamais versionnées (HF icimathieu/structuration-gt-tal-enc-2026)
+data/
+*.tar.zst
+*.parquet
+
+# Méta de session Claude Code (interne), comme dans le repo structuration
+CLAUDE.md
+.claude/
+
+.DS_Store
+
+# Ops de flotte (IP, machines, crons) : hors git, dépôt public
+scripts/collecte/campagne_A/config/
+scripts/collecte/campagne_A/ops_rog/
+scripts/collecte/campagne_A/*.plist
+scripts/collecte/campagne_A/monitor_*.sh
+scripts/collecte/campagne_A/run_*.sh
+scripts/collecte/echantillon_112/monitor_tal_gt.sh
+scripts/collecte/echantillon_112/run_gt_rog.sh
